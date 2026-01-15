@@ -7,7 +7,7 @@ Olá! Seja muito bem-vindo(a) ao meu portfólio. 👋
 A ideia aqui não foi usar bibliotecas prontas, mas sim construir a lógica do zero para entender melhor como o computador coleta, limpa e armazena a informação.
 
 ## 🛠 Tecnologias Utilizadas
-* **Python ** 
+* **Python** 
 * **CSV Module** 
 * **VS Code** 
 
@@ -22,5 +22,6 @@ A ideia aqui não foi usar bibliotecas prontas, mas sim construir a lógica do z
 2.  Execute o arquivo principal:
         python analisadordegastos.py
 3.  Insira os dados solicitados e digite 'sair' no nome para finalizar e gerar o relatório.
+
 
 *Desenvolvido por Thais S. Amorim.*
