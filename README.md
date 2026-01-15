@@ -13,7 +13,7 @@ A ideia aqui não foi usar bibliotecas prontas, mas sim construir a lógica do z
 
 ## 📋 Funcionalidades
 1.  **Coleta de Dados Interativa** 
-2.  **Data Cleaning **
+2.  **Data Cleaning**
 3.  **Análise Estatística**
 4.  **Persistência de Dados** 
 
@@ -25,3 +25,4 @@ A ideia aqui não foi usar bibliotecas prontas, mas sim construir a lógica do z
 
 
 *Desenvolvido por Thais S. Amorim.*
+
