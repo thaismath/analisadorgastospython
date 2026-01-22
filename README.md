@@ -2,7 +2,7 @@
 
 > *Um projeto prático de automação financeira usando Python.*
 
-Olá! Seja muito bem-vindo(a) ao meu portfólio. 👋
+![Demonstração do app](exemplosaida.png)
 
 Projeto foi desenvolvido com o objetivo de analisar gastos pessoais a partir de dados estruturados em arquivo CSV, aplicando conceitos de análise de dados, organização da informação e interpretação de resultados.
 O projeto simula um cenário real de análise financeira, permitindo identificar padrões de consumo, totais por categoria e comportamento de gastos ao longo do tempo.
@@ -40,3 +40,4 @@ Transformar dados brutos de gastos em informações organizadas que auxiliem na 
 
 
 *Desenvolvido por Thais S. Amorim.*
+
