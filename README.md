@@ -4,25 +4,39 @@
 
 Olá! Seja muito bem-vindo(a) ao meu portfólio. 👋
 
-A ideia aqui não foi usar bibliotecas prontas, mas sim construir a lógica do zero para entender melhor como o computador coleta, limpa e armazena a informação.
+Projeto foi desenvolvido com o objetivo de analisar gastos pessoais a partir de dados estruturados em arquivo CSV, aplicando conceitos de análise de dados, organização da informação e interpretação de resultados.
+O projeto simula um cenário real de análise financeira, permitindo identificar padrões de consumo, totais por categoria e comportamento de gastos ao longo do tempo.
 
-## 🛠 Tecnologias Utilizadas
+## Objetivo
+
+Transformar dados brutos de gastos em informações organizadas que auxiliem na compreensão e no controle financeiro, utilizando Python como ferramenta de análise.
+
+## Tecnologias Utilizadas
 * **Python** 
 * **CSV Module** 
-* **VS Code** 
+* **VS Code**
 
-## 📋 Funcionalidades
-1.  **Coleta de Dados Interativa** 
-2.  **Data Cleaning**
-3.  **Análise Estatística**
-4.  **Persistência de Dados** 
+## Funcionalidades
+* Leitura de dados a partir de arquivo CSV
+* Organização dos gastos por categoria
+* Cálculo do total de despesas
+* Análise de valores por tipo de gasto
+* Apresentação dos resultados de forma clara no terminal
 
-## 🚀 Como executar
+## Como executar
+
 1.  Clone o repositório.
-2.  Execute o arquivo principal:
+        git clone https://github.com/thaismath/analisadorgastospython.git
+3.  Execute o arquivo principal:
         python analisadordegastos.py
-3.  Insira os dados solicitados e digite 'sair' no nome para finalizar e gerar o relatório.
+4.  Insira os dados solicitados e digite 'sair' no nome para finalizar e gerar o relatório.
+
+## Aprendizados
+
+* Manipulação de dados em Python
+* Estruturação lógica de análises
+* Organização e validação de informações
+* Aplicação prática de conceitos de análise de dados
 
 
 *Desenvolvido por Thais S. Amorim.*
-
